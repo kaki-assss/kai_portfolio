@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>自身のポートフォリオ</title>
+  
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Noto+Sans+JP:wght@400;700&display=swap');
+
+    :root {
+      --neon-pink: #ff00ff;
+      --neon-blue: #00f3ff;
+      --neon-yellow: #fcee0a;
+      --dark-bg: #0d0d0d;
+    }
+
+    body {
+      background-color: var(--dark-bg);
+      background-image: 
+        radial-gradient(circle, rgba(0, 243, 255, 0.05) 1px, transparent 1px);
+      background-size: 20px 20px;
+      color: #e0e0e0;
+      font-family: 'Orbitron', 'Noto Sans JP', sans-serif;
+      margin: 0;
+      padding: 40px 20px;
+      line-height: 1.8;
+    }
+
+    /* 走査線 */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: repeating-linear-gradient(0deg, rgba(0,0,0,0.15) 0px, rgba(0,0,0,0.15) 1px, transparent 1px, transparent 2px);
+      pointer-events: none;
+      z-index: 100;
+    }
+
+    h2, h3 {
+      color: var(--neon-yellow);
+      border-left: 4px solid var(--neon-pink);
+      padding-left: 15px;
+      text-shadow: 2px 2px 0px var(--neon-pink);
+    }
+
+    p, ul, table {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--neon-blue);
+      padding: 20px;
+      clip-path: polygon(0 0, 100% 0, 100% 85%, 95% 100%, 0 100%);
+      box-shadow: inset 0 0 10px rgba(0, 243, 255, 0.2);
+    }
+
+    li::before {
+      content: ">> ";
+      color: var(--neon-blue);
+    }
+
+    table {
+      width: 100%;
+      color: var(--neon-blue);
+      font-weight: bold;
+    }
+  </style>
+  </head>
+  <title>自身のポートフォリオ</title>
+</head>
+<body>
+  
+    <h2>自己紹介</h2>
+    <p>
+      大学に通っています、AAAです。<br>
+      プログラミングができるようになりたいです。
+    </p>
+
+    <h3>プロフィール</h3>
+    <ul>
+      <li>名前：AAA（トリプルエイ！）</li>
+      <li>所在地：東京（エイヴェッキュス！）</li>
+      <li>得意領域：パシり</li>
+    </ul>
+
+    <h3>技術</h3>
+    <table>
+        <td>資格や免許をたくさんとりたいです。</td>
+    </table>
+
+    <h3>アピールできる活動</h3>
+    <p>
+    生きているだけで素晴らしいと思います
+    </p>
+
+    <h3>連絡先</h3>
+    <p>内緒☆</p>
+    
+    <h3>経歴</h3>
+    <p>パシり生活うん十年</p>
+    <script src="kai_portfolio.js"></script>
+</body>
+</html>
